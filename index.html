@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Login | PPWEB</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+        <h2>Welcome Back</h2>
+        <p class="subtitle">Login untuk melihat biodata</p>
+
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+        <button onclick="login()">Login</button>
+        <p id="error"></p>
+    </div>
+</div>
+
+<script>
+function login(){
+    let user = document.getElementById("username").value;
+    let pass = document.getElementById("password").value;
+
+    if(user === "alfi" && pass === "12345"){
+        window.location.href = "biodata.html";
+    } else {
+        document.getElementById("error").innerHTML = "Username atau password salah!";
+    }
+}
+</script>
+
+</body>
+</html>
